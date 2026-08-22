@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahmed Amine Agougil — Cybersecurity & Network Security</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                500: "#1d638f",
+                600: "#164e72",
+                accent: "#38bdf8",
+              },
+            },
+            fontFamily: {
+              sans: [
+                "Inter",
+                "Segoe UI",
+                "-apple-system",
+                "BlinkMacSystemFont",
+                "sans-serif",
+              ],
+              mono: ["JetBrains Mono", "Fira Code", "monospace"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="bg-neutral-950 text-neutral-300 font-sans antialiased selection:bg-neutral-800 selection:text-white border-t-2 border-sky-500"
+  >
+    <!-- ==================== HEADER / NAV ==================== -->
+    <header
+      class="sticky top-0 z-50 bg-neutral-950/90 backdrop-blur border-b border-neutral-800"
+    >
+      <div
+        class="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between"
+      >
+        <a
+          href="#"
+          class="font-semibold text-white tracking-tight hover:text-sky-400 transition-colors"
+        >
+          Ahmed Amine Agougil
+        </a>
+
+        <div class="flex items-center gap-4">
+          <!-- Language Switcher -->
+          <button
+            id="lang-toggle"
+            class="flex items-center gap-1.5 px-2.5 py-1 text-xs font-mono font-medium rounded border border-neutral-800 bg-neutral-900 text-neutral-300 hover:text-white hover:border-neutral-700 transition-colors"
+          >
+            <i data-lucide="globe" class="w-3.5 h-3.5 text-sky-400"></i>
+            <span id="lang-label">FR</span>
+          </button>
+
+          <!-- CV Link (Opens in new tab) -->
+          <a
+            id="cv-link"
+            href="Ahmed_Amine_Agougil_CV_EN.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-white bg-neutral-800 hover:bg-neutral-700 border border-neutral-700 rounded transition-colors"
+          >
+            <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+            <span data-en="View CV" data-fr="Voir le CV">View CV</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-6 py-12 space-y-20">
+      <!-- ==================== HERO SECTION ==================== -->
+      <section class="space-y-6 pt-4">
+        <div class="space-y-2">
+          <div class="flex items-center gap-2 font-mono text-xs text-sky-400">
+            <span
+              class="inline-block w-2 h-2 rounded-full bg-emerald-500"
+            ></span>
+            <span
+              data-en="Casablanca, Morocco • Open to Opportunities"
+              data-fr="Casablanca, Maroc • En recherche d'opportunités"
+              >Casablanca, Morocco • Open to Opportunities</span
+            >
+          </div>
+          <h1 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+            Cybersecurity & Network Security
+          </h1>
+          <p
+            class="text-neutral-400 text-base leading-relaxed max-w-2xl"
+            data-en="Cybersecurity graduate (FSSM, Mention Très Bien) with practical experience in network defense, enterprise firewall configuration (pfSense), virtualized penetration testing, and backend architecture."
+            data-fr="Diplômé en Cybersécurité (FSSM, Mention Très Bien) avec une expérience pratique en défense réseau, pare-feu d'entreprise (pfSense), tests d'intrusion en environnement virtualisé et architecture backend."
+          >
+            Cybersecurity graduate (FSSM, Mention Très Bien) with practical
+            experience in network defense, enterprise firewall configuration
+            (pfSense), virtualized penetration testing, and backend
+            architecture.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 pt-2 font-mono text-xs">
+          <a
+            href="mailto:agougilamine@gmail.com"
+            class="px-3 py-1.5 rounded bg-neutral-900 border border-neutral-800 text-neutral-300 hover:text-white hover:border-neutral-700 transition-colors flex items-center gap-2"
+          >
+            <i data-lucide="mail" class="w-3.5 h-3.5 text-sky-400"></i>
+            agougilamine@gmail.com
+          </a>
+          <a
+            href="https://github.com/Amine-Agougil"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-3 py-1.5 rounded bg-neutral-900 border border-neutral-800 text-neutral-300 hover:text-white hover:border-neutral-700 transition-colors flex items-center gap-2"
+          >
+            <i data-lucide="github" class="w-3.5 h-3.5 text-sky-400"></i> GitHub
+          </a>
+          <a
+            href="https://linkedin.com/in/amine-agougil-715422317"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-3 py-1.5 rounded bg-neutral-900 border border-neutral-800 text-neutral-300 hover:text-white hover:border-neutral-700 transition-colors flex items-center gap-2"
+          >
+            <i data-lucide="linkedin" class="w-3.5 h-3.5 text-sky-400"></i>
+            LinkedIn
+          </a>
+        </div>
+      </section>
+
+      <!-- ==================== EXPERIENCE ==================== -->
+      <section class="space-y-6">
+        <h2
+          class="text-xs font-mono uppercase tracking-widest text-neutral-400 border-b border-neutral-800 pb-2"
+          data-en="Experience"
+          data-fr="Expérience Professionnelle"
+        >
+          Experience
+        </h2>
+
+        <div class="space-y-8">
+          <!-- EYSI -->
+          <div class="space-y-2">
+            <div
+              class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1"
+            >
+              <h3
+                class="text-base font-semibold text-white"
+                data-en="Cybersecurity & Software Engineering Intern — EYSI"
+                data-fr="Stagiaire Cybersécurité & Ingénierie Logicielle — EYSI"
+              >
+                Cybersecurity & Software Engineering Intern — EYSI
+              </h3>
+              <span class="font-mono text-xs text-neutral-400"
+                >2026 • Marrakech, Morocco</span
+              >
+            </div>
+            <ul
+              class="list-disc list-outside ml-4 space-y-1.5 text-sm text-neutral-400 leading-relaxed"
+            >
+              <li
+                data-en="Engineered reverse proxy load balancing architecture to handle traffic distribution, optimize routing, and enforce endpoint security for the Yacool mobile application."
+                data-fr="Configuration d'une architecture reverse proxy pour la répartition de charge, l'optimisation du trafic et la sécurisation des endpoints de l'application mobile Yacool."
+              >
+                Engineered reverse proxy load balancing architecture to handle
+                traffic distribution, optimize routing, and enforce endpoint
+                security for the Yacool mobile application.
+              </li>
+              <li
+                data-en="Audited backend application logic to remediate vulnerabilities and improve overall system stability."
+                data-fr="Correction des vulnérabilités applicatives, refactorisation backend et amélioration de la stabilité générale."
+              >
+                Audited backend application logic to remediate vulnerabilities
+                and improve overall system stability.
+              </li>
+            </ul>
+          </div>
+
+          <!-- URBA -->
+          <div class="space-y-2">
+            <div
+              class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1"
+            >
+              <h3
+                class="text-base font-semibold text-white"
+                data-en="Web Application Developer Intern — URBA Groupe"
+                data-fr="Stagiaire Développeur Web — URBA Groupe"
+              >
+                Web Application Developer Intern — URBA Groupe
+              </h3>
+              <span class="font-mono text-xs text-neutral-400"
+                >May 2025 • Marrakech, Morocco</span
+              >
+            </div>
+            <ul
+              class="list-disc list-outside ml-4 space-y-1.5 text-sm text-neutral-400 leading-relaxed"
+            >
+              <li
+                data-en="Contributed to architectural planning and backend development for a MERN stack user dashboard with PHP Mailer automation."
+                data-fr="Contribution à l'architecture backend d'un tableau de bord (stack MERN) et intégration de l'automatisation d'e-mails via PHP Mailer."
+              >
+                Contributed to architectural planning and backend development
+                for a MERN stack user dashboard with PHP Mailer automation.
+              </li>
+              <li
+                data-en="Supported the secure maintenance, structure, and deployment of corporate web properties."
+                data-fr="Maintenance, structuration et déploiement sécurisé des sites web de l'entreprise."
+              >
+                Supported the secure maintenance, structure, and deployment of
+                corporate web properties.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FEATURED LABS & TECHNICAL REPORTS ==================== -->
+      <section class="space-y-6">
+        <div
+          class="flex justify-between items-baseline border-b border-neutral-800 pb-2"
+        >
+          <h2
+            class="text-xs font-mono uppercase tracking-widest text-neutral-400"
+            data-en="Featured Labs & Technical Reports"
+            data-fr="Projets & Rapports Techniques"
+          >
+            Featured Labs & Technical Reports
+          </h2>
+          <span
+            class="font-mono text-xs text-sky-400"
+            data-en="5 Documented Audits"
+            data-fr="5 Rapports Documentés"
+            >5 Documented Audits</span
+          >
+        </div>
+
+        <div class="grid grid-cols-1 gap-6">
+          <!-- Lab 1: Pentest & Internal Security Audit -->
+          <div
+            class="p-5 rounded-lg border border-neutral-800/80 bg-neutral-900/30 space-y-3"
+          >
+            <div class="flex justify-between items-start">
+              <h3
+                class="text-base font-semibold text-white"
+                data-en="Internal Security Audit & Penetration Testing"
+                data-fr="Audit de Sécurité Interne & Tests d'Intrusion"
+              >
+                Internal Security Audit & Penetration Testing
+              </h3>
+              <span
+                class="font-mono text-[11px] text-red-400 bg-red-950/40 px-2 py-0.5 rounded border border-red-900/40"
+                data-en="Offensive Security"
+                data-fr="Sécurité Offensive"
+                >Offensive Security</span
+              >
+            </div>
+            <p
+              class="text-sm text-neutral-400 leading-relaxed"
+              data-en="Executed an end-to-end security assessment across an isolated Ubuntu server environment. Simulated MitM interception via Arpspoof and Ettercap, exploited the vsftpd 2.3.4 backdoor using Metasploit, cracked MD5 and WPA handshakes with John the Ripper and Aircrack-ng, and tested active defense triggers with PortSentry."
+              data-fr="Réalisation d'une évaluation complète de sécurité sur serveur Ubuntu isolé. Simulation d'attaques Man-in-the-Middle (Arpspoof, Ettercap), exploitation de la backdoor vsftpd 2.3.4 avec Metasploit, cassage de hashes et handshakes Wi-Fi (John, Aircrack-ng) et validation de la défense active via PortSentry."
+            >
+              Executed an end-to-end security assessment across an isolated
+              Ubuntu server environment. Simulated MitM interception via
+              Arpspoof and Ettercap, exploited the vsftpd 2.3.4 backdoor using
+              Metasploit, cracked MD5 and WPA handshakes with John the Ripper
+              and Aircrack-ng, and tested active defense triggers with
+              PortSentry.
+            </p>
+            <div
+              class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-2 border-t border-neutral-800/60 font-mono text-xs"
+            >
+              <div class="text-neutral-400">
+                Nmap • Metasploit • Ettercap • Burp Suite • PortSentry • Maltego
+              </div>
+              <a
+                href="reports/Security_Audit_and_Penetration_Testing_Report.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-sky-400 hover:text-sky-300 transition-colors shrink-0"
+              >
+                <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+                <span
+                  data-en="Technical Report (PDF) →"
+                  data-fr="Rapport Technique (PDF) →"
+                  >Technical Report (PDF) →</span
+                >
+              </a>
+            </div>
+          </div>
+
+          <!-- Lab 2: pfSense High Availability -->
+          <div
+            class="p-5 rounded-lg border border-neutral-800/80 bg-neutral-900/30 space-y-3"
+          >
+            <div class="flex justify-between items-start">
+              <h3
+                class="text-base font-semibold text-white"
+                data-en="High Availability pfSense Firewall Cluster"
+                data-fr="Cluster Pare-Feu Haute Disponibilité (pfSense CARP)"
+              >
+                High Availability pfSense Firewall Cluster
+              </h3>
+              <span
+                class="font-mono text-[11px] text-sky-400 bg-sky-950/40 px-2 py-0.5 rounded border border-sky-900/40"
+                data-en="Infrastructure HA"
+                data-fr="Haute Disponibilité"
+                >Infrastructure HA</span
+              >
+            </div>
+            <p
+              class="text-sm text-neutral-400 leading-relaxed"
+              data-en="Engineered a resilient Active/Passive firewall cluster using pfSense. Implemented virtual IPs with CARP for transparent gateway failover, real-time connection state table replication using pfsync over an isolated link, and XMLRPC configuration synchronization."
+              data-fr="Déploiement d'un cluster de pare-feux Actif/Passif sous pfSense. Configuration d'adresses IP virtuelles CARP pour le basculement transparent de passerelle, réplication d'états de connexion en temps réel (pfsync) et synchronisation automatique de configuration par XMLRPC."
+            >
+              Engineered a resilient Active/Passive firewall cluster using
+              pfSense. Implemented virtual IPs with CARP for transparent gateway
+              failover, real-time connection state table replication using
+              pfsync over an isolated link, and XMLRPC configuration
+              synchronization.
+            </p>
+            <div
+              class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-2 border-t border-neutral-800/60 font-mono text-xs"
+            >
+              <div class="text-neutral-400">
+                pfSense • CARP • pfsync • XMLRPC • Hybrid NAT • Failover
+              </div>
+              <a
+                href="reports/High_Availability_pfSense_Cluster_Report.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-sky-400 hover:text-sky-300 transition-colors shrink-0"
+              >
+                <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+                <span
+                  data-en="Technical Report (PDF) →"
+                  data-fr="Rapport Technique (PDF) →"
+                  >Technical Report (PDF) →</span
+                >
+              </a>
+            </div>
+          </div>
+
+          <!-- Lab 3: VPN & Cryptography -->
+          <div
+            class="p-5 rounded-lg border border-neutral-800/80 bg-neutral-900/30 space-y-3"
+          >
+            <div class="flex justify-between items-start">
+              <h3
+                class="text-base font-semibold text-white"
+                data-en="Multi-Layer VPNs & Asymmetric Cryptography"
+                data-fr="Tunnels VPN Multi-Niveaux & Cryptographie Asymétrique"
+              >
+                Multi-Layer VPNs & Asymmetric Cryptography
+              </h3>
+              <span
+                class="font-mono text-[11px] text-emerald-400 bg-emerald-950/40 px-2 py-0.5 rounded border border-emerald-900/40"
+                data-en="Defense in Depth"
+                data-fr="Défense en Profondeur"
+                >Defense in Depth</span
+              >
+            </div>
+            <p
+              class="text-sm text-neutral-400 leading-relaxed"
+              data-en="Constructed a multi-layered security architecture comprising an IPsec Site-to-Site tunnel (IKEv2, ESP AES-256) between two pfSense routers, a point-to-point OpenVPN tunnel (TUN interface, AES-256-CBC), and application-level RSA-4096 file encryption using GnuPG/OpenPGP."
+              data-fr="Mise en œuvre d'une stratégie de défense en profondeur combinant un tunnel IPsec Site-à-Site (IKEv2, ESP AES-256), un tunnel OpenVPN Hôte-à-Hôte (interface TUN, AES-256-CBC) et le chiffrement asymétrique de fichiers sensibles via OpenPGP (clés RSA-4096)."
+            >
+              Constructed a multi-layered security architecture comprising an
+              IPsec Site-to-Site tunnel (IKEv2, ESP AES-256) between two pfSense
+              routers, a point-to-point OpenVPN tunnel (TUN interface,
+              AES-256-CBC), and application-level RSA-4096 file encryption using
+              GnuPG/OpenPGP.
+            </p>
+            <div
+              class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-2 border-t border-neutral-800/60 font-mono text-xs"
+            >
+              <div class="text-neutral-400">
+                IPsec (IKEv2/ESP) • OpenVPN • GnuPG • RSA-4096 • pfSense
+              </div>
+              <a
+                href="reports/VPN_IPsec_OpenVPN_OpenPGP_Report.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-sky-400 hover:text-sky-300 transition-colors shrink-0"
+              >
+                <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+                <span
+                  data-en="Technical Report (PDF) →"
+                  data-fr="Rapport Technique (PDF) →"
+                  >Technical Report (PDF) →</span
+                >
+              </a>
+            </div>
+          </div>
+
+          <!-- Lab 4: Captive Portal & RADIUS -->
+          <div
+            class="p-5 rounded-lg border border-neutral-800/80 bg-neutral-900/30 space-y-3"
+          >
+            <div class="flex justify-between items-start">
+              <h3
+                class="text-base font-semibold text-white"
+                data-en="Enterprise Captive Portal & Centralized RADIUS"
+                data-fr="Portail Captif d'Entreprise & Authentification RADIUS"
+              >
+                Enterprise Captive Portal & Centralized RADIUS
+              </h3>
+              <span
+                class="font-mono text-[11px] text-amber-400 bg-amber-950/40 px-2 py-0.5 rounded border border-amber-900/40"
+                data-en="Network Access Control"
+                data-fr="Contrôle d'Accès"
+                >Network Access Control</span
+              >
+            </div>
+            <p
+              class="text-sm text-neutral-400 leading-relaxed"
+              data-en="Deployed a secure network access control solution using pfSense Captive Portal integrated with a centralized FreeRADIUS server (MariaDB backend) and Daloradius web interface. Implemented RSA-encrypted guest vouchers with automated expiration."
+              data-fr="Déploiement d'un contrôle d'accès réseau avec portail captif pfSense intégré à un serveur FreeRADIUS centralisé (MariaDB) et interface Daloradius. Mise en place de tickets invités (Vouchers) chiffrés par RSA avec expiration temporelle."
+            >
+              Deployed a secure network access control solution using pfSense
+              Captive Portal integrated with a centralized FreeRADIUS server
+              (MariaDB backend) and Daloradius web interface. Implemented
+              RSA-encrypted guest vouchers with automated expiration.
+            </p>
+            <div
+              class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-2 border-t border-neutral-800/60 font-mono text-xs"
+            >
+              <div class="text-neutral-400">
+                pfSense • FreeRADIUS • Daloradius • MariaDB • RSA Vouchers
+              </div>
+              <a
+                href="reports/Captive_Portal_RADIUS_pfSense_Report.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-sky-400 hover:text-sky-300 transition-colors shrink-0"
+              >
+                <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+                <span
+                  data-en="Technical Report (PDF) →"
+                  data-fr="Rapport Technique (PDF) →"
+                  >Technical Report (PDF) →</span
+                >
+              </a>
+            </div>
+          </div>
+
+          <!-- Lab 5: PKI & Kerberos SSO -->
+          <div
+            class="p-5 rounded-lg border border-neutral-800/80 bg-neutral-900/30 space-y-3"
+          >
+            <div class="flex justify-between items-start">
+              <h3
+                class="text-base font-semibold text-white"
+                data-en="Public Key Infrastructure (PKI) & Kerberos SSO"
+                data-fr="Infrastructure à Clés Publiques (PKI) & Kerberos SSO"
+              >
+                Public Key Infrastructure (PKI) & Kerberos SSO
+              </h3>
+              <span
+                class="font-mono text-[11px] text-purple-400 bg-purple-950/40 px-2 py-0.5 rounded border border-purple-900/40"
+                data-en="Identity & Cryptography"
+                data-fr="Identité & Certificats"
+                >Identity & Cryptography</span
+              >
+            </div>
+            <p
+              class="text-sm text-neutral-400 leading-relaxed"
+              data-en="Built an OpenSSL Root Certificate Authority (RSA-4096) to issue HTTPS certificates for Active Directory/IIS web services and generate PKCS#12 digital signature containers. Implemented a centralized Kerberos KDC architecture for passwordless SSH authentication (GSSAPI)."
+              data-fr="Création d'une Autorité de Certification racine OpenSSL (RSA-4096) pour délivrer des certificats HTTPS (Active Directory / IIS) et des conteneurs PKCS#12 pour signature numérique de PDF. Configuration de Kerberos KDC pour l'authentification SSO SSH via GSSAPI."
+            >
+              Built an OpenSSL Root Certificate Authority (RSA-4096) to issue
+              HTTPS certificates for Active Directory/IIS web services and
+              generate PKCS#12 digital signature containers. Implemented a
+              centralized Kerberos KDC architecture for passwordless SSH
+              authentication (GSSAPI).
+            </p>
+            <div
+              class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-2 border-t border-neutral-800/60 font-mono text-xs"
+            >
+              <div class="text-neutral-400">
+                OpenSSL Root CA • Kerberos KDC • GSSAPI • TLS 1.3 • PKCS#12 •
+                IIS HTTPS
+              </div>
+              <a
+                href="Kerberos_PKI_HTTPS.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-sky-400 hover:text-sky-300 transition-colors shrink-0"
+              >
+                <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+                <span
+                  data-en="Technical Report (PDF) →"
+                  data-fr="Rapport Technique (PDF) →"
+                  >Technical Report (PDF) →</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SKILLS ==================== -->
+      <section class="space-y-6">
+        <h2
+          class="text-xs font-mono uppercase tracking-widest text-neutral-400 border-b border-neutral-800 pb-2"
+          data-en="Technical Competencies"
+          data-fr="Compétences Techniques"
+        >
+          Technical Competencies
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+          <div
+            class="p-4 rounded border border-neutral-800/60 bg-neutral-900/20"
+          >
+            <span
+              class="font-semibold text-white block mb-1"
+              data-en="Network & Perimeter Defense"
+              data-fr="Réseaux & Sécurité Périmétrique"
+              >Network & Perimeter Defense</span
+            >
+            <p class="text-neutral-400 text-xs leading-relaxed">
+              pfSense, CARP Failover, IPsec & OpenVPN, Reverse Proxy,
+              Subnetting, TCP/IP, Active/Passive Reconnaissance.
+            </p>
+          </div>
+          <div
+            class="p-4 rounded border border-neutral-800/60 bg-neutral-900/20"
+          >
+            <span
+              class="font-semibold text-white block mb-1"
+              data-en="Identity & Cryptography"
+              data-fr="Identité & Cryptographie"
+              >Identity & Cryptography</span
+            >
+            <p class="text-neutral-400 text-xs leading-relaxed">
+              Kerberos (KDC/GSSAPI), OpenSSL Root CA, TLS 1.3, PKCS#12,
+              FreeRADIUS, Daloradius, GnuPG (OpenPGP).
+            </p>
+          </div>
+          <div
+            class="p-4 rounded border border-neutral-800/60 bg-neutral-900/20"
+          >
+            <span
+              class="font-semibold text-white block mb-1"
+              data-en="Systems & Virtualization"
+              data-fr="Systèmes & Virtualisation"
+              >Systems & Virtualization</span
+            >
+            <p class="text-neutral-400 text-xs leading-relaxed">
+              Ubuntu Server, Kali Linux, VMware Workstation, Webmin, Portsentry,
+              System Hardening.
+            </p>
+          </div>
+          <div
+            class="p-4 rounded border border-neutral-800/60 bg-neutral-900/20"
+          >
+            <span
+              class="font-semibold text-white block mb-1"
+              data-en="Development & Scripting"
+              data-fr="Développement & Scripting"
+              >Development & Scripting</span
+            >
+            <p class="text-neutral-400 text-xs leading-relaxed">
+              Python, C++, JavaScript, Node.js, Express.js, MongoDB, RESTful
+              APIs, Git/GitHub.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== EDUCATION ==================== -->
+      <section class="space-y-6">
+        <h2
+          class="text-xs font-mono uppercase tracking-widest text-neutral-400 border-b border-neutral-800 pb-2"
+          data-en="Education & Certifications"
+          data-fr="Formation & Certifications"
+        >
+          Education & Certifications
+        </h2>
+
+        <div class="space-y-4">
+          <div
+            class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1"
+          >
+            <div>
+              <h3
+                class="text-sm font-semibold text-white"
+                data-en="Bachelor’s Degree in Cybersecurity"
+                data-fr="Licence en Cybersécurité"
+              >
+                Bachelor’s Degree in Cybersecurity
+              </h3>
+              <p class="text-xs text-neutral-400">
+                Faculty of Sciences Semlalia Marrakech (FSSM)
+              </p>
+            </div>
+            <div class="text-left sm:text-right">
+              <span
+                class="font-mono text-xs text-emerald-400 font-medium"
+                data-en="Mention Très Bien (Highest Distinction)"
+                data-fr="Mention Très Bien"
+                >Mention Très Bien (Highest Distinction)</span
+              >
+              <span
+                class="font-mono text-xs text-neutral-400 block sm:inline sm:ml-2"
+                >• 2026</span
+              >
+            </div>
+          </div>
+
+          <div
+            class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 pt-2"
+          >
+            <div>
+              <h3 class="text-sm font-semibold text-white">
+                ISC2 Certified in Cybersecurity (CC)
+              </h3>
+              <p class="text-xs text-neutral-400">ISC2</p>
+            </div>
+            <span
+              class="font-mono text-xs text-sky-400"
+              data-en="In Progress / Exam Prep"
+              data-fr="En cours de préparation"
+              >In Progress / Exam Prep</span
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer
+      class="border-t border-neutral-800 py-8 text-center text-xs font-mono text-neutral-400"
+    >
+      <div
+        class="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4"
+      >
+        <span>Ahmed Amine Agougil © 2026</span>
+        <div class="flex gap-4">
+          <a
+            href="https://github.com/Amine-Agougil"
+            class="hover:text-white transition-colors"
+            >GitHub</a
+          >
+          <a
+            href="https://linkedin.com/in/amine-agougil-715422317"
+            class="hover:text-white transition-colors"
+            >LinkedIn</a
+          >
+          <a
+            href="mailto:agougilamine@gmail.com"
+            class="hover:text-white transition-colors"
+            >Email</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lucide Script -->
+    <script>
+      lucide.createIcons();
+    </script>
+
+    <!-- Bilingual Toggle Script -->
+    <script>
+      let currentLang = "en";
+      const langToggleBtn = document.getElementById("lang-toggle");
+      const langLabel = document.getElementById("lang-label");
+      const cvLink = document.getElementById("cv-link");
+
+      function updateLanguage(lang) {
+        document.querySelectorAll("[data-en]").forEach((el) => {
+          el.textContent = el.getAttribute(`data-${lang}`);
+        });
+
+        if (lang === "fr") {
+          cvLink.href = "Ahmed_Amine_Agougil_CV_FR.pdf";
+          langLabel.textContent = "EN";
+        } else {
+          cvLink.href = "Ahmed_Amine_Agougil_CV_EN.pdf";
+          langLabel.textContent = "FR";
+        }
+
+        currentLang = lang;
+        localStorage.setItem("preferred_lang", lang);
+      }
+
+      langToggleBtn.addEventListener("click", () => {
+        updateLanguage(currentLang === "en" ? "fr" : "en");
+      });
+
+      const savedLang = localStorage.getItem("preferred_lang");
+      if (savedLang) {
+        updateLanguage(savedLang);
+      }
+    </script>
+  </body>
+</html>
